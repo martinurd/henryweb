@@ -4,18 +4,24 @@ import React from 'react'
 
 const cardData = [
     {
+        label: "GP loans",
         title: "Fund Managers",
-        description: "Unlock some of the value of your unrealized interests without selling or giving up upside. We can work with entire GPs or individual partners independently. ",
+        description: "Unlock some of the value of your unrealized interests without selling or giving up upside. We can work with entire GPs or individual partners independently.",
+        collateral: "Secured by management fees, GP commitments and carried interest",
         delay: 200,
     },
     {
+        label: "Sponsor loans",
         title: "Independent Sponsors",
         description: "Leverage your interests from unrealized deals to fund new acquisitions, boost your skin in the game and strengthen your fundraising position.",
+        collateral: "Secured by management fees, GP commitments and interests in prior deals",
         delay: 400,
     },
     {
-        title: "Limited Partners & HNWIs",
-        description: "Manage your liquidity or private market exposure without selling interests at a discount. Our terms are LPA-friendly.",
+        label: "LP loans",
+        title: "Limited Partners, RIAs & Wealth Platforms",
+        description: "Manage your liquidity or private market exposure without selling interests at a discount. We also work with advisors and wealth platforms on behalf of their clients. Our terms are LPA-friendly.",
+        collateral: "Secured by LP fund interests, including feeder and evergreen fund positions",
         delay: 600,
         className: "sm:col-span-2 lg:col-span-1"
     }
@@ -44,11 +50,17 @@ export default function SecondSection() {
                                 data-aos-delay={card.delay}
                                 className={`bg-white/10 font-cormorant-garamond border border-gray-300 rounded-xl p-6 sm:p-8 hover:bg-white/20 transition-all duration-300 shadow-lg flex flex-col h-full ${card.className || ''}`}
                             >
+                                <span className="text-[14px] sm:text-[16px] uppercase tracking-wide font-[700] text-[#296354] mb-2">
+                                    {card.label}
+                                </span>
                                 <h3 className="text-[20px] sm:text-[22px] md:text-[24px] font-[600] text-black mb-4 leading-tight">
                                     {card.title}
                                 </h3>
                                 <p className="text-[16px] sm:text-[18px] md:text-[20px] text-black leading-snug flex-grow">
                                     {card.description}
+                                </p>
+                                <p className="text-[14px] sm:text-[16px] md:text-[17px] text-black/80 italic mt-4 leading-snug">
+                                    {card.collateral}
                                 </p>
                                 <button>
                                     <Link

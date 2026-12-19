@@ -7,6 +7,8 @@ import ThirdSection from '../ExperienceSection/ThirdSection';
 import FourthSection from '../ExperienceSection/FourthSection';
 import AboutSection from '../about-section/AboutSection';
 import DealExamples from '../deal-examples/DealExamples';
+import WhyBorrow from '../why-borrow/WhyBorrow';
+import HowItWorks from '../how-it-works/HowItWorks';
 import Contact from '../Contact/Contact';
 
 export default function Banner() {
@@ -39,7 +41,7 @@ export default function Banner() {
               data-aos-delay="10"
             >
               <h1 className="text-[28px] sm:text-[32px] font-cormorant-garamond md:text-[40px] lg:text-[55px] font-[700] text-white mb-6 leading-tight  ">
-                Liquidity Solutions for Private Equity Investors & Professionals
+                Loans against private fund interests
               </h1>
             </div>
             <div
@@ -48,7 +50,7 @@ export default function Banner() {
               data-aos-delay="10"
             >
               <p className="text-[16px] font-cormorant-garamond  sm:text-[18px] md:text-[20px] lg:text-[22px] text-white max-w-[1200px] leading-relaxed">
-                We help PE sponsors, professionals, and limited partners unlock the value of their illiquid investments with flexible, non-dilutive credit.
+                Borrow against management fees, carried interest, GP commitments and LP fund interests instead of selling them. Keep your ownership and your upside.
               </p>
             </div>
 
@@ -68,6 +70,10 @@ export default function Banner() {
       <section className="relative w-full" style={{ backgroundColor: '#EEECE3' }}>
         <ExperienceSection />
         <SecondSection />
+        <Divider />
+        <WhyBorrow />
+        <Divider />
+        <HowItWorks />
         <Divider />
         <ThirdSection />
         <Divider />
