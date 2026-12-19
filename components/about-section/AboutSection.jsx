@@ -32,6 +32,11 @@ const team = [
         email: 'sebastian@henrycap.com',
         initials: 'SL',
     },
+    {
+        name: 'Anne Jori Novo',
+        title: 'Director',
+        initials: 'AN',
+    },
 ];
 
 export default function AboutSection() {
@@ -69,7 +74,7 @@ export default function AboutSection() {
                     data-aos-delay="10"
                 >
                     {team.map((person) => (
-                        <div key={person.email} className="bg-white/10 group hover:bg-white/20 p-4 rounded-lg transition-all duration-300 w-full max-w-[20rem]">
+                        <div key={person.name} className="bg-white/10 group hover:bg-white/20 p-4 rounded-lg transition-all duration-300 w-full max-w-[20rem]">
                             {person.photo ? (
                                 <Image src={person.photo}
                                     width={500}
@@ -97,12 +102,14 @@ export default function AboutSection() {
                                 </h3>
                             )}
                             <p className="text-[16px] text-white/80 mb-2">{person.title}</p>
-                            <a
-                                href={`mailto:${person.email}`}
-                                className="text-[16px] text-white "
-                            >
-                                {person.email}
-                            </a>
+                            {person.email && (
+                                <a
+                                    href={`mailto:${person.email}`}
+                                    className="text-[16px] text-white "
+                                >
+                                    {person.email}
+                                </a>
+                            )}
                         </div>
                     ))}
                 </div>
