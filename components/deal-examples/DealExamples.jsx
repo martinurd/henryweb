@@ -3,28 +3,74 @@ import React from 'react'
 
 const examples = [
     {
-        borrower: "Growth equity manager",
-        size: "~$3m",
-        collateral: "Management fees, GP commitments and carried interest",
-        delay: 100,
-    },
-    {
-        borrower: "Former senior partner at a large PE firm",
-        size: "~$5m",
-        collateral: "Carried interest and GP commitments",
-        delay: 200,
-    },
-    {
-        borrower: "Family office",
         size: "~$7m",
+        borrower: "Family office",
         collateral: "A diversified portfolio of private fund interests",
-        delay: 300,
     },
     {
-        borrower: "Secondaries manager",
+        size: "~$5m",
+        borrower: "Former senior partner at a large PE firm",
+        collateral: "Carried interest and GP commitments",
+    },
+    {
+        size: "~$5m",
+        borrower: "Fund manager",
+        collateral: "Management fees and GP commitments across several funds",
+    },
+    {
+        size: "~$4m",
+        borrower: "Fund manager",
+        collateral: "Management fees, GP commitments and real estate",
+    },
+    {
+        size: "~$3m",
+        borrower: "Multi-fund manager",
+        collateral: "Management fees and GP commitments",
+    },
+    {
+        size: "~$3m",
+        borrower: "Growth equity manager",
+        collateral: "Management fees, GP commitments and carried interest",
+    },
+    {
+        size: "~$3m",
+        borrower: "Fund manager",
+        collateral: "Management fees and GP commitment",
+    },
+    {
+        size: "~$1.5m",
+        borrower: "Independent sponsor",
+        collateral: "Management fees and GP commitments",
+    },
+    {
+        size: "~$1.5m",
+        borrower: "Emerging fund manager",
+        collateral: "Management fees and GP commitment",
+    },
+    {
+        size: "~$1.3m",
+        borrower: "Fund manager",
+        collateral: "Management fees and GP commitment",
+    },
+    {
+        size: "~$0.8m",
+        borrower: "Independent sponsor",
+        collateral: "Secondary fund interests and direct investments",
+    },
+    {
         size: "~$0.6m",
+        borrower: "Secondaries manager",
         collateral: "Management fees and GP commitment, structured as a delayed-draw loan. Fully repaid.",
-        delay: 400,
+    },
+    {
+        size: "~$0.5m",
+        borrower: "Fund manager",
+        collateral: "Management fees",
+    },
+    {
+        size: null,
+        borrower: "Individual investor",
+        collateral: "LP fund interests and real estate. Closed December 2026.",
     },
 ];
 
@@ -48,12 +94,14 @@ export default function DealExamples() {
                                 key={index}
                                 data-aos="fade"
                                 data-aos-duration="200"
-                                data-aos-delay={ex.delay}
+                                data-aos-delay={(index % 4) * 100}
                                 className="bg-white/10 border border-gray-300 rounded-xl p-6 sm:p-8 hover:bg-white/20 transition-all duration-300 shadow-lg flex flex-col h-full"
                             >
-                                <span className="text-[28px] sm:text-[32px] font-[700] text-[#013220] mb-2">
-                                    {ex.size}
-                                </span>
+                                {ex.size && (
+                                    <span className="text-[28px] sm:text-[32px] font-[700] text-[#013220] mb-2">
+                                        {ex.size}
+                                    </span>
+                                )}
                                 <h3 className="text-[18px] sm:text-[20px] md:text-[22px] font-[600] text-black mb-3 leading-tight">
                                     {ex.borrower}
                                 </h3>
