@@ -15,7 +15,7 @@ const cardData = [
     },
     {
         title: "Limited Partners & HNWIs",
-        description: "Manage your liquidity or private market exposure without selling interests at a discount. Our terms are LPA-friendly and don't require personal guarantees. ",
+        description: "Manage your liquidity or private market exposure without selling interests at a discount. Our terms are LPA-friendly.",
         delay: 600,
         className: "sm:col-span-2 lg:col-span-1"
     }

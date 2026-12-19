@@ -13,7 +13,7 @@ export default function Faqs() {
         {
             id: 'faq2',
             question: 'What is your typical check size?',
-            answer: 'Our typical check size ranges from $250,000 to $25 million, though we can be flexible based on the specific situation and assets involved.'
+            answer: 'Our typical check size ranges from $1 million to $10 million, though we can be flexible based on the specific situation and assets involved.'
         },
         {
             id: 'faq3',
@@ -23,7 +23,7 @@ export default function Faqs() {
         {
             id: 'faq4',
             question: 'Do you require personal guarantees?',
-            answer: 'No, we do not require personal guarantees. Our lending is based on the quality and value of the underlying assets.'
+            answer: 'Most of our loans include a personal guaranty alongside the pledged assets. Sizing is still based on the quality and value of the underlying assets.'
         },
         {
             id: 'faq5',
@@ -38,7 +38,7 @@ export default function Faqs() {
         {
             id: 'faq7',
             question: 'Why would a GP want to use this?',
-            answer: 'Gain liquidity without giving up any upside, and with an option to defer all cash repayments until a sale. No personal guarantees, no control rights, and LPA-friendly.'
+            answer: 'Gain liquidity without giving up any upside, and with an option to defer all cash repayments until a sale. No control rights, and LPA-friendly.'
         },
         {
             id: 'faq8',
@@ -48,7 +48,7 @@ export default function Faqs() {
         {
             id: 'faq9',
             question: 'Size of loans can you facilitate?',
-            answer: 'From $250k to $25m+. We can work with individuals or entire partnerships.'
+            answer: 'Typically $1m to $10m. We can work with individuals or entire partnerships.'
         },
         {
             id: 'faq10',
