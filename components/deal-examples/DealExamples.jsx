@@ -38,6 +38,11 @@ const examples = [
         collateral: "Management fees and GP commitment",
     },
     {
+        size: "~$1.6m",
+        borrower: "Individual investor",
+        collateral: "LP fund interests and real estate. Closed December 2026.",
+    },
+    {
         size: "~$1.5m",
         borrower: "Independent sponsor",
         collateral: "Management fees and GP commitments",
@@ -66,11 +71,6 @@ const examples = [
         size: "~$0.5m",
         borrower: "Fund manager",
         collateral: "Management fees",
-    },
-    {
-        size: null,
-        borrower: "Individual investor",
-        collateral: "LP fund interests and real estate. Closed December 2026.",
     },
 ];
 

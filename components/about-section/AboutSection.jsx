@@ -21,7 +21,7 @@ const team = [
         photo: austin,
     },
     {
-        name: 'Joseph Tuck',
+        name: 'Joey Tuck',
         title: 'General Counsel',
         email: 'joey@henrycap.com',
         initials: 'JT',
