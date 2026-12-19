@@ -58,10 +58,10 @@ export default function FourthSection() {
                                     </li>
                                     <li className="text-black">
                                         <span className="text-[16px] sm:text-[18px] md:text-[20px] font-[700] block mb-2">
-                                            No personal guaranty
+                                            Asset-backed underwriting
                                         </span>
                                         <p className="text-[14px] sm:text-[16px] md:text-[18px] font-[500]">
-                                            Recourse only against the interests pledged, not the borrower behind them 
+                                            Sized on the value of the pledged assets and secured by first-priority liens
                                         </p>
                                     </li>
                                     <li className="text-black">

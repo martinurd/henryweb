@@ -40,7 +40,7 @@ export default function ThirdSection() {
                                 <ul className="space-y-6">
                                     <li className="text-black">
                                         <span className="text-[16px] sm:text-[18px] md:text-[20px] font-[700] block mb-2 font-cormorant-garamond">Check size</span>
-                                        <p className="text-[14px] sm:text-[16px] md:text-[18px] font-[500]">$250k - $15m</p>
+                                        <p className="text-[14px] sm:text-[16px] md:text-[18px] font-[500]">$1m - $10m</p>
                                     </li>
                                     <li className="text-black">
                                         <span className="text-[16px] sm:text-[18px] md:text-[20px] font-[700] block mb-2">Use case</span>
