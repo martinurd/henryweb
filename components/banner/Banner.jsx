@@ -50,7 +50,7 @@ export default function Banner() {
               data-aos-delay="10"
             >
               <p className="text-[16px] font-cormorant-garamond  sm:text-[18px] md:text-[20px] lg:text-[22px] text-white max-w-[1200px] leading-relaxed">
-                Borrow against management fees, carried interest, GP commitments and LP fund interests instead of selling them. Keep your ownership and your upside.
+                Borrow against management fees, GP commitments and LP fund interests instead of selling them. Keep your ownership and your upside.
               </p>
             </div>
 
