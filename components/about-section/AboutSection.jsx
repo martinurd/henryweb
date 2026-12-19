@@ -68,6 +68,20 @@ export default function AboutSection() {
                 </div>
 
                 <div
+                    data-aos="fade"
+                    data-aos-duration="100"
+                    data-aos-delay="10"
+                    className="text-center mb-10"
+                >
+                    <h3 id="leadership-team" className="text-[30px] font-[700] text-white mb-3">
+                        Leadership Team
+                    </h3>
+                    <p className="text-[18px] text-white/90">
+                        We have $125m of credit across two warehouse facilities.
+                    </p>
+                </div>
+
+                <div
                     className="flex flex-wrap justify-center gap-10 lg:gap-16 mb-8"
                     data-aos="fade"
                     data-aos-duration="100"
