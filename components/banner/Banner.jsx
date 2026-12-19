@@ -9,6 +9,7 @@ import AboutSection from '../about-section/AboutSection';
 import DealExamples from '../deal-examples/DealExamples';
 import WhyBorrow from '../why-borrow/WhyBorrow';
 import HowItWorks from '../how-it-works/HowItWorks';
+import ForAdvisors from '../for-advisors/ForAdvisors';
 import Contact from '../Contact/Contact';
 
 export default function Banner() {
@@ -74,6 +75,8 @@ export default function Banner() {
         <WhyBorrow />
         <Divider />
         <HowItWorks />
+        <Divider />
+        <ForAdvisors />
         <Divider />
         <ThirdSection />
         <Divider />
