@@ -16,24 +16,9 @@ export default function Faqs() {
             answer: 'Our typical check size ranges from $1 million to $10 million, though we can be flexible based on the specific situation and assets involved.'
         },
         {
-            id: 'faq3',
-            question: 'How long does the process take?',
-            answer: 'Once we receive all necessary documentation, we can typically close within 2-3 weeks. We pride ourselves on being responsive and efficient throughout the process.'
-        },
-        {
-            id: 'faq4',
-            question: 'Do you require personal guarantees?',
-            answer: 'Most of our loans include a personal guaranty alongside the pledged assets. Sizing is still based on the quality and value of the underlying assets.'
-        },
-        {
             id: 'faq5',
             question: 'What are your typical terms?',
             answer: 'Our terms are flexible and tailored to the needs of each borrower. We can offer 1-4 year terms and have the ability to accrue interest as PIK, do a mix of PIK and cash pay, have interest-only payments until maturity, or simply charge cash interest. Principal repayments can amortize after a grace period or be repaid in bullet payments with any accrued PIK when realizations come in.'
-        },
-        {
-            id: 'faq6',
-            question: 'Do you require board or LP approval?',
-            answer: 'No, our structures are typically designed to work within existing LPA frameworks without requiring special approvals.'
         },
         {
             id: 'faq7',

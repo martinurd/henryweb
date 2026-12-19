@@ -6,6 +6,7 @@ import Divider from '../divider/Divider';
 import ThirdSection from '../ExperienceSection/ThirdSection';
 import FourthSection from '../ExperienceSection/FourthSection';
 import AboutSection from '../about-section/AboutSection';
+import DealExamples from '../deal-examples/DealExamples';
 import Contact from '../Contact/Contact';
 
 export default function Banner() {
@@ -71,6 +72,8 @@ export default function Banner() {
         <ThirdSection />
         <Divider />
         <FourthSection />
+        <Divider />
+        <DealExamples />
         <AboutSection />
         <Contact/>
       </section>
