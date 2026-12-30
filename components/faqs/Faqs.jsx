@@ -13,17 +13,7 @@ export default function Faqs() {
         {
             id: 'faq2',
             question: 'What is your typical check size?',
-            answer: 'Our typical check size ranges from $250,000 to $25 million, though we can be flexible based on the specific situation and assets involved.'
-        },
-        {
-            id: 'faq3',
-            question: 'How long does the process take?',
-            answer: 'Once we receive all necessary documentation, we can typically close within 2-3 weeks. We pride ourselves on being responsive and efficient throughout the process.'
-        },
-        {
-            id: 'faq4',
-            question: 'Do you require personal guarantees?',
-            answer: 'No, we do not require personal guarantees. Our lending is based on the quality and value of the underlying assets.'
+            answer: 'Our typical check size ranges from $1 million to $10 million, though we can be flexible based on the specific situation and assets involved.'
         },
         {
             id: 'faq5',
@@ -31,14 +21,9 @@ export default function Faqs() {
             answer: 'Our terms are flexible and tailored to the needs of each borrower. We can offer 1-4 year terms and have the ability to accrue interest as PIK, do a mix of PIK and cash pay, have interest-only payments until maturity, or simply charge cash interest. Principal repayments can amortize after a grace period or be repaid in bullet payments with any accrued PIK when realizations come in.'
         },
         {
-            id: 'faq6',
-            question: 'Do you require board or LP approval?',
-            answer: 'No, our structures are typically designed to work within existing LPA frameworks without requiring special approvals.'
-        },
-        {
             id: 'faq7',
             question: 'Why would a GP want to use this?',
-            answer: 'Gain liquidity without giving up any upside, and with an option to defer all cash repayments until a sale. No personal guarantees, no control rights, and LPA-friendly.'
+            answer: 'Gain liquidity without giving up any upside, and with an option to defer all cash repayments until a sale. No control rights, and LPA-friendly.'
         },
         {
             id: 'faq8',
@@ -48,7 +33,7 @@ export default function Faqs() {
         {
             id: 'faq9',
             question: 'Size of loans can you facilitate?',
-            answer: 'From $250k to $25m+. We can work with individuals or entire partnerships.'
+            answer: 'Typically $1m to $10m. We can work with individuals or entire partnerships.'
         },
         {
             id: 'faq10',

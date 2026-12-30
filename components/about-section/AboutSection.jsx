@@ -5,6 +5,40 @@ import austin from '../../public/about/austin.png'
 import Image from 'next/image'
 import Link from 'next/link'
 
+const team = [
+    {
+        name: 'Martin Urdapilleta',
+        title: 'Co-Founder',
+        email: 'martin@henrycap.com',
+        linkedin: 'https://www.linkedin.com/in/martin-urdapilleta',
+        photo: martin,
+    },
+    {
+        name: 'Austin Brady',
+        title: 'Co-Founder',
+        email: 'austin@henrycap.com',
+        linkedin: 'https://www.linkedin.com/in/austin-brady',
+        photo: austin,
+    },
+    {
+        name: 'Joey Tuck',
+        title: 'General Counsel',
+        email: 'joey@henrycap.com',
+        initials: 'JT',
+    },
+    {
+        name: 'Sebastian Lutz',
+        title: 'Managing Director',
+        email: 'sebastian@henrycap.com',
+        initials: 'SL',
+    },
+    {
+        name: 'Anne Jori Novo',
+        title: 'Director',
+        initials: 'AN',
+    },
+];
+
 export default function AboutSection() {
     return (
         <section id="about" className="pt-16 pb-16 px-4 md:px-8 bg-[#2F4C44] font-cormorant-garamond">
@@ -34,51 +68,64 @@ export default function AboutSection() {
                 </div>
 
                 <div
-                    className="flex flex-col md:flex-row justify-center gap-16 mb-8"
+                    data-aos="fade"
+                    data-aos-duration="100"
+                    data-aos-delay="10"
+                    className="text-center mb-10"
+                >
+                    <h3 id="leadership-team" className="text-[30px] font-[700] text-white mb-3">
+                        Leadership Team
+                    </h3>
+                    <p className="text-[18px] text-white/90">
+                        We have $125m of credit across two warehouse facilities.
+                    </p>
+                </div>
+
+                <div
+                    className="flex flex-wrap justify-center gap-10 lg:gap-16 mb-8"
                     data-aos="fade"
                     data-aos-duration="100"
                     data-aos-delay="10"
                 >
-                    <div className="bg-white/10 group hover:bg-white/20 p-4 rounded-lg transition-all duration-300">
-                        <Image  src={martin} 
-                                width={500} 
-                                height={500} 
-                                alt='Martin Urdapilleta' 
-                                className='w-72 h-auto rounded-2xl' />
+                    {team.map((person) => (
+                        <div key={person.name} className="bg-white/10 group hover:bg-white/20 p-4 rounded-lg transition-all duration-300 w-full max-w-[20rem]">
+                            {person.photo ? (
+                                <Image src={person.photo}
+                                    width={500}
+                                    height={500}
+                                    alt={person.name}
+                                    className='w-72 h-auto rounded-2xl' />
+                            ) : (
+                                <div
+                                    aria-hidden="true"
+                                    className="w-72 aspect-square rounded-2xl bg-white/15 flex items-center justify-center text-white text-[64px] font-[600]"
+                                >
+                                    {person.initials}
+                                </div>
+                            )}
 
-                        <Link href="https://www.linkedin.com/in/martin-urdapilleta" target='_blank'>
-                            <h3 className="text-[20px] text-white my-2 font-[600] transform duration-300 group-hover:text-blue-400">
-
-                                Martin Urdapilleta
-                            </h3>
-                        </Link>
-                        <a
-                            href="mailto:martin@henrycap.com"
-                            className="text-[16px] text-white "
-                        >
-                            martin@henrycap.com
-
-                        </a>
-                    </div>
-                    <div className="bg-white/10 group hover:bg-white/20 p-4 rounded-lg transition-all duration-300">
-                        <Image  src={austin} 
-                                width={500} 
-                                height={500} 
-                                className='w-72 h-auto rounded-2xl'
-                                alt="Austin Brady" />
-
-                        <Link href="https://www.linkedin.com/in/austin-brady" target='_blank'>
-                            <h3 className="text-[20px] text-white my-2 font-[600] transform duration-300 group-hover:text-blue-400">
-                                Austin Brady
-                            </h3>
-                        </Link>
-                        <a
-                            href="mailto:austin@henrycap.com"
-                            className="text-[16px] text-white "
-                        >
-                            austin@henrycap.com
-                        </a>
-                    </div>
+                            {person.linkedin ? (
+                                <Link href={person.linkedin} target='_blank'>
+                                    <h3 className="text-[20px] text-white mt-2 font-[600] transform duration-300 group-hover:text-blue-400">
+                                        {person.name}
+                                    </h3>
+                                </Link>
+                            ) : (
+                                <h3 className="text-[20px] text-white mt-2 font-[600]">
+                                    {person.name}
+                                </h3>
+                            )}
+                            <p className="text-[16px] text-white/80 mb-2">{person.title}</p>
+                            {person.email && (
+                                <a
+                                    href={`mailto:${person.email}`}
+                                    className="text-[16px] text-white "
+                                >
+                                    {person.email}
+                                </a>
+                            )}
+                        </div>
+                    ))}
                 </div>
             </div>
         </section>

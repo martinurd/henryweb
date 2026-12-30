@@ -76,6 +76,7 @@ export default function Navbar() {
             {[
               { href: '/#about', text: 'About Us' },
               { href: '/#why-henry', text: 'Why Henry' },
+              { href: '/#for-advisors', text: 'For Advisors' },
               { href: '/faqs', text: 'FAQ' },
               { href: '/#contact-us', text: 'Contact Us' },
             ].map((item, index) => (
@@ -105,6 +106,7 @@ export default function Navbar() {
           {[
             { href: '/#about', text: 'About Us' },
             { href: '#why-henry', text: 'Why Henry' },
+            { href: '/#for-advisors', text: 'For Advisors' },
             { href: '/faqs', text: 'FAQ' },
             { href: '/#contact-us', text: 'Contact Us' },
           ].map((item, index) => (
